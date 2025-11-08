@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Nguezana Robert</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+   <nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-logo">
+            <a href="index.html">Nguezana Robert</a>
+        </div>
+        <div class="nav-menu" id="navMenu">
+            <a href="index.html" class="nav-link">Accueil</a>
+            <a href="about.html" class="nav-link">À Propos</a>
+            <a href="blog.html" class="nav-link">Blog</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+            <div class="nav-toggle" id="navToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </div>
+</nav>
+
+    <section class="contact">
+        <div class="container">
+            <h1 class="section-title">Restons en Contact</h1>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-message">
+                        <p>
+                            "Vous avez une question, une suggestion, ou vous souhaitez simplement échanger ? 
+                            N'hésitez pas à me contacter ! Je serai ravi de discuter avec vous."
+                        </p>
+                    </div>
+
+                    <div class="contact-details">
+                        <h2>Mes Coordonnées Directes</h2>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Téléphone / WhatsApp</h3>
+                                <a href="tel:+237640246820" class="contact-link">+237 6 40 24 68 20</a>
+                                <p class="contact-note">N'hésitez pas à m'appeler ou à m'envoyer un message WhatsApp</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Adresse E-mail</h3>
+                                <a href="mailto:nguezanarobert16@gmail.com" class="contact-link">nguezanarobert16@gmail.com</a>
+                                <p class="contact-note">Je vous réponds dans les plus brefs délais</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="response-time">
+                        <p><strong>Je m'engage à vous répondre dans les plus brefs délais. Merci pour votre intérêt !</strong></p>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h2>Formulaire de Contact</h2>
+                    <form id="contactForm" action="mailto:nguezanarobert16@gmail.com" method="post" enctype="text/plain" >
+                        <div class="form-group">
+                            <label for="name">Votre Nom</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Votre Adresse E-mail</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Objet du message</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Votre Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+      <!-- Pied de page -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    "Passionné par l'informatique et l'innovation" • 
+                    <strong>Nguezana Robert</strong> • 
+                    &copy; 2025 Tous droits réservés
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
